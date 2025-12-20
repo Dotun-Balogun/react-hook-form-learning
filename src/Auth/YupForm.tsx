@@ -33,6 +33,7 @@ const YupForm = () => {
      
   return (
     <div className='flex flex-col py-20 items-center justify-center'>
+        <h1 className='text-2xl font-bold'>Yup YouTube Form</h1>
     <form onSubmit={handleSubmit(onSubmit)} noValidate className='max-w-md'>
     <div className='flex flex-col gap-y-2'>
        <label className='text-sm font-medium text-gray-700 flex flex-col'  htmlFor='name'>
