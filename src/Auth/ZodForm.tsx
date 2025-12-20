@@ -30,7 +30,7 @@ const ZodForm = () => {
         console.log('form submitted')
     }
 
-     
+    
   return (
     <div className='flex flex-col py-20 items-center justify-center'>
         <h1 className='text-2xl font-bold'>Zod YouTube Form</h1>
