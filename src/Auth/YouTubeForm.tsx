@@ -43,7 +43,8 @@ const form = useForm<FormValues>({
     phNumber:[{number:'09888888888'}],
     age:0,
     dob:new Date()
-  }
+  },
+  mode:'all'
 })
 
 // destructuring UseForm object
